@@ -1,0 +1,45 @@
+#services:
+#  db:
+#    image: postgres:15
+#    container_name: makeup-db
+#    environment:
+#      POSTGRES_USER: postgres
+#      POSTGRES_PASSWORD: Hs045889092
+#      POSTGRES_DB: makeup_inventory
+#    ports:
+#      - "5433:5432"  # hostPort:containerPort
+#    volumes:
+#      - makeup-db-data:/var/lib/postgresql/data
+#
+#volumes:
+#  makeup-db-data:
+version: "3.9"
+
+services:
+  makeup-db:
+    image: postgres:15
+    container_name: makeup-db
+    restart: always
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: Hs045889092
+      POSTGRES_DB: makeupdb
+    ports:
+      - "5432:5432"
+    volumes:
+      - makeup-db-data:/var/lib/postgresql/data
+
+  pgadmin:
+    image: dpage/pgadmin4
+    container_name: pgadmin
+    restart: always
+    environment:
+      PGADMIN_DEFAULT_EMAIL: admin@admin.com
+      PGADMIN_DEFAULT_PASSWORD: admin
+    ports:
+      - "8080:80"
+
+volumes:
+  makeup-db-data:
+
+

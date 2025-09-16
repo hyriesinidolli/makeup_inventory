@@ -1,0 +1,79 @@
+/* --- Layout baseline --- */
+html, body { height: 100%; }
+body { background: #fafafa; }
+
+/* --- Ngjyrat e temës --- */
+:root{
+    --cherry:#7b0b2e;          /* vishnje e errët (primary) */
+    --cherry-600:#8f1238;
+    --cherry-700:#650927;
+    --accent:#f7d7e2;          /* rozë e lehtë */
+}
+
+/* Navbar & Sidebar */
+.navbar { background: var(--cherry) !important; }
+.sidebar {
+    background: var(--cherry) !important;
+    min-height: calc(100vh - 56px); /* 56px ~ lartësia e navbar-it */
+    color: #fff;
+}
+.sidebar a {
+    color: #fff !important;
+    text-decoration: none;
+    display: block;
+    padding: .65rem 1rem;
+    border-radius: .5rem;
+}
+.sidebar a.active, .sidebar a:hover {
+    background: var(--cherry-600);
+}
+
+/* Buttons & Links */
+.btn-primary{
+    background: var(--cherry) !important;
+    border-color: var(--cherry-700) !important;
+}
+.btn-outline-primary{
+    color: var(--cherry) !important;
+    border-color: var(--cherry) !important;
+}
+.btn-outline-primary:hover{
+    background: var(--cherry) !important;
+    color: #fff !important;
+}
+a, .text-primary{ color: var(--cherry) !important; }
+
+/* Cards & Tables */
+.card{
+    border: 0;
+    box-shadow: 0 6px 20px rgba(0,0,0,.06);
+    border-radius: 1rem;
+    background: #fff;
+}
+.table thead th{
+    background: #f6f6f6;
+    border-bottom: 2px solid #eee;
+}
+
+/* Content spacing */
+main { padding: 1.5rem; }
+
+/* --- Logout button (always white) --- */
+.navbar .btn-logout {
+    color: #fff !important;
+    border: 1px solid #fff !important;
+    background: transparent !important;
+    transition: 0.2s ease-in-out;
+}
+.navbar .btn-logout:hover {
+    background: #fff !important;
+    color: var(--cherry) !important;
+}
+
+/* --- Navbar brand (Makeup Inventory always white) --- */
+.navbar .navbar-brand {
+    color: #fff !important;
+}
+.navbar .navbar-brand:hover {
+    color: #f6f6f6 !important;
+}
